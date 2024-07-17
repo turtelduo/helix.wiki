@@ -1,4 +1,3 @@
-
 # Table of Contents
 
 - [My Favourites from Celestion](#my-favourites-from-celestion)
@@ -110,4 +109,4 @@ The Neo Creamback is every ounce a Classic Celestion delivering all the magical 
 
 Choose the Celestion Neo Creamback speaker response for the growl, presence and articulation of your dreams.
 
-[Top of Page](#celestion-irs)
+Go to top of page [Table of Contents](#table-of-contents)
