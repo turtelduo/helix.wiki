@@ -13,8 +13,8 @@
 - [G10 Vintage](#g10-vintage)
 - [Neo Creamback](#neo-creamback)
 
-My Favourites from Celestion
-===
+# My Favourites from Celestion
+
 Vintage 30 - 1x12 (Closed Back)  
 G12M Greenback - 1x12 (Closed Back)  
 G12M-65 Creamback - 1x12 (Closed Back)  
