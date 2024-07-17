@@ -1,4 +1,5 @@
 #### Table of Contents
+- [My Favourites from Celestion](#favourites-from-celestion)
 - [G12 EVH](#g12-evh)
 - [Heritage G12M](#heritage-g12m)
 - [Heritage G12H (55)](#heritage-g12h-55)
@@ -11,7 +12,9 @@
 - [Neo Creamback](#neo-creamback)
 
 Favourites from Celestion
-=========================
+===
+***
+
 *Vintage 30 - 1x12 (Closed Back)
 *G12M Greenback - 1x12 (Closed Back)
 *G12M-65 Creamback - 1x12 (Closed Back)
