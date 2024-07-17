@@ -5,7 +5,7 @@ Once imported, the .wav files are automatically conformed to the compatible IR p
 
 mono  
 24 bit  
-48 kHz  (48000 Hz)
+48 kHz  (48000 Hz)  
 43 ms (~ 2048/48000 )  
 2048 samples
 
