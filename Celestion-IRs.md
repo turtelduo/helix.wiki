@@ -1,33 +1,34 @@
-# Favourites from Celestion
-
-Vintage 30 - 1x12 (Closed Back)
-G12M Greenback - 1x12 (Closed Back)
-G12M-65 Creamback - 1x12 (Closed Back)
-
-G12 EVH - 4x12 (Closed Back)
-Heritage G12H 55 - 4x12 (Closed Back)
-Heritage G12M - 4x12 (Closed Back)
-Vintage 30 - 4x12 (Closed Back)
-
-G10 Greenback - 4x10 (Closed Back)
-G10 Vintage - 4x10 (Closed Back)
-G10 Creamback - 4x10 (Closed Back)
-
 #### Table of Contents
-- [G12 EVH](#id_evh)
-- [Heritage G12M](#id_g12m)
-- [Heritage G12H (55)](#id_g12h)
-- [Vintage 30](#id_v30)
-- [G12M Greenback](#id_g12m)
-- [G12M-65 Creamback](#id_g12m-65)
-- [G10 Creamback](#id_g10c)
-- [G10 Greenback](#id_g10g)
-- [G10 Vintage](#id_g10v)
-- [Neo Creamback](#id_neo)
+- [G12 EVH](#g12-evh)
+- [Heritage G12M](#heritage-g12m)
+- [Heritage G12H (55)](#heritage-g12h-55)
+- [Vintage 30](#vintage-30)
+- [G12M Greenback](#g12m-greenback)
+- [G12M-65 Creamback](#g12m-65-creamback)
+- [G10 Creamback](#g10-creamback)
+- [G10 Greenback](#g10-greenback)
+- [G10 Vintage](#g10-vintage)
+- [Neo Creamback](#neo-creamback)
+
+Favourites from Celestion
+=========================
+*Vintage 30 - 1x12 (Closed Back)
+*G12M Greenback - 1x12 (Closed Back)
+*G12M-65 Creamback - 1x12 (Closed Back)
+
+*G12 EVH - 4x12 (Closed Back)
+*Heritage G12H 55 - 4x12 (Closed Back)
+*Heritage G12M - 4x12 (Closed Back)
+*Vintage 30 - 4x12 (Closed Back)
+
+*G10 Greenback - 4x10 (Closed Back)
+*G10 Vintage - 4x10 (Closed Back)
+*G10 Creamback - 4x10 (Closed Back)
 
 
+https://github.com/turtelduo/helix/wiki/Celestion-IRs#g12-evh
 
-G12 EVH {#id_evh}
+G12 EVH
 =======
 The Celestion G12 EVH bears the initials of possibly the most influential rock guitarist of the past 40 years – Eddie Van Halen – an avid user of vintage Celestion Greenbacks from the outset of his career.
 
@@ -38,7 +39,7 @@ Celestion’s EVH speakers retain the renowned ‘brown sound’ associated with
 Countless guitarists have sought to reproduce the distinctive Van Halen sound over the years, and now this quest just got a whole lot easier, with the Celestion G12 EVH impulse response offering you an authentic digital version of this classic speaker.
 
 
-Heritage G12M {#id_g12m}
+Heritage G12M
 =============
 The Celestion Heritage G12M speaker impulse response gives you silky smooth ‘60s tone with sweet, organic overdrive, in a digital format for use in a wide range of DAWs and amp simulators.
 
@@ -47,7 +48,7 @@ The Heritage Series G12M speaker is a faithful recreation of the original ‘60s
 The Celestion Heritage Series G12M is a modern day replica of this iconic speaker, built by hand using traditional construction methods and materials in order to recreate the seminal G12M tone as closely as possible. The result is a speaker that delivers a rich, vocal midrange, a well-articulated treble, and a warm, controlled low end, with plenty of crunch and compression if you dig in.
 
 
-Heritage G12H (55) {#id_g12h}
+Heritage G12H (55)
 ==================
 The Celestion Heritage G12H 55Hz speaker impulse response offers guitarists the unmistakable mojo of late 60s rock guitar tones in a convenient, easy to use digital format.
 
@@ -56,31 +57,31 @@ The G12H (55) features a hefty 50oz ceramic magnet and a lower resonance 55Hz (a
 In singles and pairs it delivers strong and warm lows – but it’s in a 4×12 configuration where it comes into its own, generating a great chugging ‘thump’ of the kind that that guitar heroes are made of. With a densely complex mid-range and a fine-grained treble, the G12H (55) is excellent for cranking out brooding power chords, complemented by smooth and rich bridge pickup tones and flute-like neck pickup tones.
 
 
-Vintage 30 {#id_v30}
+Vintage 30
 ==========
 For over three decades, the Celestion Vintage 30 has been the go-to speaker for players looking for a broad range of rock and metal tones.
 
 Now you can have its complex combination of tight bass tones, meaty mids and detailed highs as an official Celestion digital download. Whether at home, on the road or in a studio, get the impact, tone and attitude of the Celestion Vintage 30 with these IRs & Dynamic Speaker Responses.
 
 
-G12M Greenback {#id_g12m}
+G12M Greenback
 ==============
 AC/DC’s Angus Young is just one of a legion of players who have always loved the distinctive break up and glorious midrange crunch of the Greenback.
 
 With the official Celestion G12M Greenback Impulse Responses & DSRs, you can unlock the sweet, saturated guitar tones that defined rock music throughout the 1970s, direct from your desktop DAW or amp modelling hardware. Download the benchmark G12M Greenback tone with these sonically faithful digital IRs & DSRs.
 
-G12M-65 Creamback {#id_g12m-65}
+G12M-65 Creamback
 =================
 Unleashed in 2012 the G12M-65 Creamback has fast become the new benchmark in guitar speaker tone. Put simply, it was built for players who love the familiar Greenback tone but crave a bolder low end. Expect a warm and woody G12M midrange, with a little added brawn.
 
 Available now direct to your home studio or touring rig, download the official Celestion G12M-65 Creamback IRs & DSRs and experience the new tonal standard.
 
-G10 Creamback {#id_g10c}
+G10 Creamback
 =============
 The Celestion G10 Creamback speaker impulse response is the highly-accurate digital representation of the 10” speaker that guitar players worldwide have been asking for, with the familiar warm, detailed and balanced tone that’s characteristic of the Creamback range.
 Compared to larger speakers, the 10” diameter offers additional punch and responsiveness as a direct result of the smaller cone size. Add to that a distinctive, expressive and warm tone and you have everything that makes the Creamback unique.
 
-G10 Greenback {#id_g10g}
+G10 Greenback
 =============
 The Celestion G10 Greenback is the 10-inch guitar speaker that thinks it’s a 12!
 Delivering a warm-bodied character and distinctive throaty growl reminiscent of its 12-inch counterpart, the G10 Greenback adds real class in small cabs and gives rise to a raunchy, full-bodied tone, rich in low-end thump in a 4×10 formation.
@@ -89,7 +90,7 @@ The Celestion G10 Greenback speaker has now been captured as a speaker Impulse R
 
 Offering a complex, enthralling mid-range and smooth, vintage top-end, the G10 Greenback remains sonically faithful to early ‘70s Celestion 10s, with a ceramic magnet that provides an instantly familiar classic rock sound.
 
-G10 Vintage {#id_g10v}
+G10 Vintage
 ===========
 The Celestion G10 Vintage speaker Impulse Responses and Dynamic Speaker Responses are the highly-accurate digital representation of the speaker that packs the punch and fast response of a 10” speaker but delivers the strong and creamy vocal tones of a 12”.
 
@@ -97,7 +98,7 @@ A worthy successor to the Vintage 10 and using the same voice coil design and ce
 
 Offering bags of attitude, use the G10 Vintage singly in a 1×10 or 2×10 cabinet configuration to add vocal warmth or in a quartet as a 4×10 for a weightier, but still lively attack.
 
-Neo Creamback {#id_neo}
+Neo Creamback
 =============
 The full set of impulse responses for the Neo Creamback including all 5 individual cabinet configurations. Gives you access to the complete library of IRs for this speaker, at a significant reduction.
 
@@ -108,5 +109,3 @@ While still providing the punch of a ceramic magnet Creamback together with a wa
 The Neo Creamback is every ounce a Classic Celestion delivering all the magical tone you’d expect from a Creamback. Available as a Dynamic Speaker Response (DSR) or Impulse Response (IR), this highly accurate digital representation is voiced to be “in between” the G12M-65 and G12H-75 Creambacks, you still get the low-end punch, warm vocal midrange and sweet refined highs the Creamback is famous for: push it hard and enjoy the ‘race-car growl’ that sets pulses racing! However, the Neo Creamback adds to this the shimmering presence like you’d get from an Alnico guitar speaker as well as some additional note separation thanks to the powerful forces of the neo magnet.
 
 Choose the Celestion Neo Creamback speaker response for the growl, presence and articulation of your dreams.
-
-
