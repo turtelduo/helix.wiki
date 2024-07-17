@@ -14,21 +14,20 @@ Table of Contents
 
 My Favourites from Celestion
 ===
-- Vintage 30 - 1x12 (Closed Back)  
-- G12M Greenback - 1x12 (Closed Back)  
-- G12M-65 Creamback - 1x12 (Closed Back)  
+Vintage 30 - 1x12 (Closed Back)  
+G12M Greenback - 1x12 (Closed Back)  
+G12M-65 Creamback - 1x12 (Closed Back)  
   
-- G12 EVH - 4x12 (Closed Back)  
-- Heritage G12H 55 - 4x12 (Closed Back)  
-- Heritage G12M - 4x12 (Closed Back)  
-- Vintage 30 - 4x12 (Closed Back)  
+G12 EVH - 4x12 (Closed Back)  
+Heritage G12H 55 - 4x12 (Closed Back)  
+Heritage G12M - 4x12 (Closed Back)  
+Vintage 30 - 4x12 (Closed Back)  
   
 G10 Greenback - 4x10 (Closed Back)  
 G10 Vintage - 4x10 (Closed Back)  
 G10 Creamback - 4x10 (Closed Back)  
 
 G12 EVH
-
 ===
 The Celestion G12 EVH bears the initials of possibly the most influential rock guitarist of the past 40 years – Eddie Van Halen – an avid user of vintage Celestion Greenbacks from the outset of his career.
 
